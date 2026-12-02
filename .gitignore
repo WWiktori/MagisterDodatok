@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Датасети (завантажуються окремо, див. README)
+rumdetect2017/
+data/
+event_table_*.csv
+*_label_All.txt
+
+# Системні файли
+.DS_Store
+Thumbs.db
